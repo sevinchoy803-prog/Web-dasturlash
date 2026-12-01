@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retseptlar katalogi</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html">🍽️ Xorazm Taomlari</a><nav id="menyu"><a href="index.html">Bosh sahifa</a><a href="katalog.html" class="faol">Retseptlar</a><a href="aloqa.html">Aloqa</a><button class="tugma-i" id="tema-btn" aria-label="Tungi rejim">🌙</button></nav><button class="tugma-i" id="burger" aria-label="Menyu" aria-expanded="false">☰</button></div></header>
+<main class="wrap">
+<section class="stat" id="statistika"><div><small>Jami taom</small><b id="st-jami"></b></div><div><small>O'rtacha narx</small><b id="st-ortacha"></b></div><div><small>Eng katta narx</small><b id="st-eng"></b></div><div><small>Eng qimmat taom</small><b id="st-qimmat"></b></div></section>
+<section class="panel"><input type="search" id="qidiruv" placeholder="Taom nomini qidiring..."><select id="kategoriya"><option value="hammasi">Barcha kategoriyalar</option></select><select id="saralash"><option value="standart">Saralash: standart</option><option value="narx-osish">Narx ↑ (arzondan)</option><option value="narx-kamayish">Narx ↓ (qimmatdan)</option><option value="nom">Nom A–Z</option></select></section>
+<p id="soni"></p><div id="katalog"></div><p id="bosh" hidden>Hech narsa topilmadi 😕</p>
+</main>
+<div id="modal" hidden><div class="modal-ichi"><button id="m-yop" aria-label="Yopish">×</button><img id="m-rasm" alt=""><div class="modal-tana"><h2 id="m-nom"></h2><p id="m-tavsif"></p><p class="meta" id="m-info"></p><div id="m-teglar"></div></div></div></div>
+<footer>© 2026 Xorazm taomlari · 4-amaliy ish</footer>
+<script src="js/data.js"></script><script src="js/katalog.js"></script><script src="js/ui.js"></script></body></html>

@@ -1,0 +1,15 @@
+// 12 ta Xorazm milliy taomi. narx — bir oilaga taxminiy xarajat (so'm)
+const taomlar = [
+  { id: 1, nomi: "Tuxum barak", kategoriya: "Xamir taomlar", narx: 28000, mavjud: true, vaqt: 50, rasm: "rasmlar/tuxum-barak.svg", teglar: ["tuxumli", "bayram", "xorazm"], tavsif: "Yupqa tuxumli xamir ichiga go'sht solinib, qaynatiladi va qatiq bilan beriladi." },
+  { id: 2, nomi: "Shivit oshi", kategoriya: "Xamir taomlar", narx: 32000, mavjud: true, vaqt: 45, rasm: "rasmlar/shivit-oshi.svg", teglar: ["ko'kat", "yashil", "xorazm"], tavsif: "Shivit (ukrop) qo'shilgan yashil lag'mon, ustiga go'shtli sous quyiladi." },
+  { id: 3, nomi: "Xorazm palovi", kategoriya: "Ikkinchi taom", narx: 85000, mavjud: true, vaqt: 120, rasm: "rasmlar/xorazm-palovi.svg", teglar: ["guruch", "go'sht", "mashhur"], tavsif: "Qo'y go'shti, sabzi va guruchdan, qozonda dumba yog'ida pishiriladi." },
+  { id: 4, nomi: "Dimlama", kategoriya: "Ikkinchi taom", narx: 70000, mavjud: true, vaqt: 150, rasm: "rasmlar/dimlama.svg", teglar: ["go'sht", "sabzavot", "qozon"], tavsif: "Go'sht va sabzavotlar qatlam-qatlam terilib, o'z sharbatida dimlanadi." },
+  { id: 5, nomi: "Gurutob", kategoriya: "Ikkinchi taom", narx: 60000, mavjud: true, vaqt: 90, rasm: "rasmlar/gurutob.svg", teglar: ["guruch", "go'sht", "xorazm"], tavsif: "Guruch va go'shtdan tayyorlanadigan, qaynatilgan sho'rvasimon xorazmcha taom." },
+  { id: 6, nomi: "Xonim", kategoriya: "Xamir taomlar", narx: 30000, mavjud: true, vaqt: 80, rasm: "rasmlar/xonim.svg", teglar: ["bug'da pishadi", "kartoshka"], tavsif: "Yupqa xamirga go'sht va kartoshka o'ralib, bug'da pishiriladi." },
+  { id: 7, nomi: "Toshkabob", kategoriya: "Ikkinchi taom", narx: 95000, mavjud: false, vaqt: 180, rasm: "rasmlar/toshkabob.svg", teglar: ["go'sht", "tosh", "bayram"], tavsif: "Qo'y go'shti qizdirilgan toshlar bilan birga yopiq idishda pishiriladi." },
+  { id: 8, nomi: "Chuchvara", kategoriya: "Birinchi taom", narx: 38000, mavjud: true, vaqt: 60, rasm: "rasmlar/chuchvara.svg", teglar: ["go'sht", "sho'rva"], tavsif: "Mayda go'shtli chuchvaralar mazali sho'rvada beriladi." },
+  { id: 9, nomi: "Qatlama", kategoriya: "Non va shirinlik", narx: 18000, mavjud: true, vaqt: 40, rasm: "rasmlar/qatlama.svg", teglar: ["xamir", "yog'li"], tavsif: "Qatlam-qatlam yog'langan yupqa xamirdan tayyorlanadigan non." },
+  { id: 10, nomi: "Mastava", kategoriya: "Birinchi taom", narx: 42000, mavjud: true, vaqt: 70, rasm: "rasmlar/mastava.svg", teglar: ["guruch", "sho'rva"], tavsif: "Go'sht, guruch va sabzavotli to'yimli sho'rva, qatiq bilan." },
+  { id: 11, nomi: "Bo'g'irsoq", kategoriya: "Non va shirinlik", narx: 15000, mavjud: false, vaqt: 35, rasm: "rasmlar/bogirsoq.svg", teglar: ["shirinlik", "choy"], tavsif: "Yog'da qovurilgan kichik xamir to'plari, choyga ajoyib." },
+  { id: 12, nomi: "Tandir somsa", kategoriya: "Non va shirinlik", narx: 25000, mavjud: true, vaqt: 75, rasm: "rasmlar/tandir-somsa.svg", teglar: ["tandir", "go'sht"], tavsif: "Go'shtli somsa tandirda pishiriladi, qirsillagan qatlamlari bilan." }
+];
